@@ -1,0 +1,190 @@
+﻿period,date,stage,round,home,away,home_goals,away_goals,home_score,extra_time,penalties
+1,2024/9/17,League phase,Matchday 1,Juventus,PSV Eindhoven,3,1,1,FALSE,FALSE
+1,2024/9/17,League phase,Matchday 1,Young Boys,Aston Villa,0,3,0,FALSE,FALSE
+1,2024/9/17,League phase,Matchday 1,Bayern München,GNK Dinamo,9,2,1,FALSE,FALSE
+1,2024/9/17,League phase,Matchday 1,Milan,Liverpool,1,3,0,FALSE,FALSE
+1,2024/9/17,League phase,Matchday 1,Real Madrid,Stuttgart,3,1,1,FALSE,FALSE
+1,2024/9/17,League phase,Matchday 1,Sporting CP,Lille,2,0,1,FALSE,FALSE
+1,2024/9/18,League phase,Matchday 1,Bologna,Shakhtar Donetsk,0,0,0.5,FALSE,FALSE
+1,2024/9/18,League phase,Matchday 1,Sparta Praha,Salzburg,3,0,1,FALSE,FALSE
+1,2024/9/18,League phase,Matchday 1,Club Brugge,Borussia Dortmund,0,3,0,FALSE,FALSE
+1,2024/9/18,League phase,Matchday 1,Celtic,Slovan Bratislava,5,1,1,FALSE,FALSE
+1,2024/9/18,League phase,Matchday 1,Manchester City,Inter,0,0,0.5,FALSE,FALSE
+1,2024/9/18,League phase,Matchday 1,Paris Saint-Germain,Girona,1,0,1,FALSE,FALSE
+1,2024/9/19,League phase,Matchday 1,Crvena Zvezda,Benfica,1,2,0,FALSE,FALSE
+1,2024/9/19,League phase,Matchday 1,Feyenoord,Bayer Leverkusen,0,4,0,FALSE,FALSE
+1,2024/9/19,League phase,Matchday 1,Atalanta,Arsenal,0,0,0.5,FALSE,FALSE
+1,2024/9/19,League phase,Matchday 1,Atlético de Madrid,Leipzig,2,1,1,FALSE,FALSE
+1,2024/9/19,League phase,Matchday 1,Monaco,Barcelona,2,1,1,FALSE,FALSE
+1,2024/9/19,League phase,Matchday 1,Brest,Sturm Graz,2,1,1,FALSE,FALSE
+3,2024/10/1,League phase,Matchday 2,Salzburg,Brest,0,4,0,FALSE,FALSE
+3,2024/10/1,League phase,Matchday 2,Stuttgart,Sparta Praha,1,1,0.5,FALSE,FALSE
+3,2024/10/1,League phase,Matchday 2,Inter,Crvena Zvezda,4,0,1,FALSE,FALSE
+3,2024/10/1,League phase,Matchday 2,Borussia Dortmund,Celtic,7,1,1,FALSE,FALSE
+3,2024/10/1,League phase,Matchday 2,Barcelona,Young Boys,5,0,1,FALSE,FALSE
+3,2024/10/1,League phase,Matchday 2,Bayer Leverkusen,Milan,1,0,1,FALSE,FALSE
+3,2024/10/1,League phase,Matchday 2,Arsenal,Paris Saint-Germain,2,0,1,FALSE,FALSE
+3,2024/10/1,League phase,Matchday 2,PSV Eindhoven,Sporting CP,1,1,0.5,FALSE,FALSE
+3,2024/10/1,League phase,Matchday 2,Slovan Bratislava,Manchester City,0,4,0,FALSE,FALSE
+3,2024/10/2,League phase,Matchday 2,Shakhtar Donetsk,Atalanta,0,3,0,FALSE,FALSE
+3,2024/10/2,League phase,Matchday 2,Girona,Feyenoord,2,3,0,FALSE,FALSE
+3,2024/10/2,League phase,Matchday 2,Liverpool,Bologna,2,0,1,FALSE,FALSE
+3,2024/10/2,League phase,Matchday 2,Leipzig,Juventus,2,3,0,FALSE,FALSE
+3,2024/10/2,League phase,Matchday 2,Benfica,Atlético de Madrid,4,0,1,FALSE,FALSE
+3,2024/10/2,League phase,Matchday 2,GNK Dinamo,Monaco,2,2,0.5,FALSE,FALSE
+3,2024/10/2,League phase,Matchday 2,Lille,Real Madrid,1,0,1,FALSE,FALSE
+3,2024/10/2,League phase,Matchday 2,Aston Villa,Bayern München,1,0,1,FALSE,FALSE
+3,2024/10/2,League phase,Matchday 2,Sturm Graz,Club Brugge,0,1,0,FALSE,FALSE
+6,2024/10/22,League phase,Matchday 3,Milan,Club Brugge,3,1,1,FALSE,FALSE
+6,2024/10/22,League phase,Matchday 3,Monaco,Crvena Zvezda,5,1,1,FALSE,FALSE
+6,2024/10/22,League phase,Matchday 3,Paris Saint-Germain,PSV Eindhoven,1,1,0.5,FALSE,FALSE
+6,2024/10/22,League phase,Matchday 3,Juventus,Stuttgart,0,1,0,FALSE,FALSE
+6,2024/10/22,League phase,Matchday 3,Arsenal,Shakhtar Donetsk,1,0,1,FALSE,FALSE
+6,2024/10/22,League phase,Matchday 3,Aston Villa,Bologna,2,0,1,FALSE,FALSE
+6,2024/10/22,League phase,Matchday 3,Girona,Slovan Bratislava,2,0,1,FALSE,FALSE
+6,2024/10/22,League phase,Matchday 3,Sturm Graz,Sporting CP,0,2,0,FALSE,FALSE
+6,2024/10/22,League phase,Matchday 3,Real Madrid,Borussia Dortmund,5,2,1,FALSE,FALSE
+6,2024/10/23,League phase,Matchday 3,Atalanta,Celtic,0,0,0.5,FALSE,FALSE
+6,2024/10/23,League phase,Matchday 3,Brest,Bayer Leverkusen,1,1,0.5,FALSE,FALSE
+6,2024/10/23,League phase,Matchday 3,Manchester City,Sparta Praha,5,0,1,FALSE,FALSE
+6,2024/10/23,League phase,Matchday 3,Leipzig,Liverpool,0,1,0,FALSE,FALSE
+6,2024/10/23,League phase,Matchday 3,Barcelona,Bayern München,4,1,1,FALSE,FALSE
+6,2024/10/23,League phase,Matchday 3,Atlético de Madrid,Lille,1,3,0,FALSE,FALSE
+6,2024/10/23,League phase,Matchday 3,Benfica,Feyenoord,1,3,0,FALSE,FALSE
+6,2024/10/23,League phase,Matchday 3,Salzburg,GNK Dinamo,0,2,0,FALSE,FALSE
+6,2024/10/23,League phase,Matchday 3,Young Boys,Inter,0,1,0,FALSE,FALSE
+8,2024/11/5,League phase,Matchday 4,PSV Eindhoven,Girona,4,0,1,FALSE,FALSE
+8,2024/11/5,League phase,Matchday 4,Slovan Bratislava,GNK Dinamo,1,4,0,FALSE,FALSE
+8,2024/11/5,League phase,Matchday 4,Real Madrid,Milan,1,3,0,FALSE,FALSE
+8,2024/11/5,League phase,Matchday 4,Liverpool,Bayer Leverkusen,4,0,1,FALSE,FALSE
+8,2024/11/5,League phase,Matchday 4,Borussia Dortmund,Sturm Graz,1,0,1,FALSE,FALSE
+8,2024/11/5,League phase,Matchday 4,Sporting CP,Manchester City,4,1,1,FALSE,FALSE
+8,2024/11/5,League phase,Matchday 4,Lille,Juventus,1,1,0.5,FALSE,FALSE
+8,2024/11/5,League phase,Matchday 4,Celtic,Leipzig,3,1,1,FALSE,FALSE
+8,2024/11/5,League phase,Matchday 4,Bologna,Monaco,0,1,0,FALSE,FALSE
+8,2024/11/6,League phase,Matchday 4,Club Brugge,Aston Villa,1,0,1,FALSE,FALSE
+8,2024/11/6,League phase,Matchday 4,Shakhtar Donetsk,Young Boys,2,1,1,FALSE,FALSE
+8,2024/11/6,League phase,Matchday 4,Paris Saint-Germain,Atlético de Madrid,1,2,0,FALSE,FALSE
+8,2024/11/6,League phase,Matchday 4,Inter,Arsenal,1,0,1,FALSE,FALSE
+8,2024/11/6,League phase,Matchday 4,Feyenoord,Salzburg,1,3,0,FALSE,FALSE
+8,2024/11/6,League phase,Matchday 4,Crvena Zvezda,Barcelona,2,5,0,FALSE,FALSE
+8,2024/11/6,League phase,Matchday 4,Sparta Praha,Brest,1,2,0,FALSE,FALSE
+8,2024/11/6,League phase,Matchday 4,Stuttgart,Atalanta,0,2,0,FALSE,FALSE
+8,2024/11/6,League phase,Matchday 4,Bayern München,Benfica,1,0,1,FALSE,FALSE
+11,2024/11/26,League phase,Matchday 5,Slovan Bratislava,Milan,2,3,0,FALSE,FALSE
+11,2024/11/26,League phase,Matchday 5,Sparta Praha,Atlético de Madrid,0,6,0,FALSE,FALSE
+11,2024/11/26,League phase,Matchday 5,Manchester City,Feyenoord,3,3,0.5,FALSE,FALSE
+11,2024/11/26,League phase,Matchday 5,Bayern München,Paris Saint-Germain,1,0,1,FALSE,FALSE
+11,2024/11/26,League phase,Matchday 5,Inter,Leipzig,1,0,1,FALSE,FALSE
+11,2024/11/26,League phase,Matchday 5,Barcelona,Brest,3,0,1,FALSE,FALSE
+11,2024/11/26,League phase,Matchday 5,Bayer Leverkusen,Salzburg,5,0,1,FALSE,FALSE
+11,2024/11/26,League phase,Matchday 5,Sporting CP,Arsenal,1,5,0,FALSE,FALSE
+11,2024/11/26,League phase,Matchday 5,Young Boys,Atalanta,1,6,0,FALSE,FALSE
+11,2024/11/27,League phase,Matchday 5,Crvena Zvezda,Stuttgart,5,1,1,FALSE,FALSE
+11,2024/11/27,League phase,Matchday 5,Sturm Graz,Girona,1,0,1,FALSE,FALSE
+11,2024/11/27,League phase,Matchday 5,Liverpool,Real Madrid,2,0,1,FALSE,FALSE
+11,2024/11/27,League phase,Matchday 5,PSV Eindhoven,Shakhtar Donetsk,3,2,1,FALSE,FALSE
+11,2024/11/27,League phase,Matchday 5,GNK Dinamo,Borussia Dortmund,0,3,0,FALSE,FALSE
+11,2024/11/27,League phase,Matchday 5,Celtic,Club Brugge,1,1,0.5,FALSE,FALSE
+11,2024/11/27,League phase,Matchday 5,Monaco,Benfica,2,3,0,FALSE,FALSE
+11,2024/11/27,League phase,Matchday 5,Aston Villa,Juventus,0,0,0.5,FALSE,FALSE
+11,2024/11/27,League phase,Matchday 5,Bologna,Lille,1,2,0,FALSE,FALSE
+13,2024/12/10,League phase,Matchday 6,GNK Dinamo,Celtic,0,0,0.5,FALSE,FALSE
+13,2024/12/10,League phase,Matchday 6,Girona,Liverpool,0,1,0,FALSE,FALSE
+13,2024/12/10,League phase,Matchday 6,Leipzig,Aston Villa,2,3,0,FALSE,FALSE
+13,2024/12/10,League phase,Matchday 6,Bayer Leverkusen,Inter,1,0,1,FALSE,FALSE
+13,2024/12/10,League phase,Matchday 6,Atalanta,Real Madrid,2,3,0,FALSE,FALSE
+13,2024/12/10,League phase,Matchday 6,Club Brugge,Sporting CP,2,1,1,FALSE,FALSE
+13,2024/12/10,League phase,Matchday 6,Shakhtar Donetsk,Bayern München,1,5,0,FALSE,FALSE
+13,2024/12/10,League phase,Matchday 6,Salzburg,Paris Saint-Germain,0,3,0,FALSE,FALSE
+13,2024/12/10,League phase,Matchday 6,Brest,PSV Eindhoven,1,0,1,FALSE,FALSE
+13,2024/12/11,League phase,Matchday 6,Atlético de Madrid,Slovan Bratislava,3,1,1,FALSE,FALSE
+13,2024/12/11,League phase,Matchday 6,Lille,Sturm Graz,3,2,1,FALSE,FALSE
+13,2024/12/11,League phase,Matchday 6,Borussia Dortmund,Barcelona,2,3,0,FALSE,FALSE
+13,2024/12/11,League phase,Matchday 6,Juventus,Manchester City,2,0,1,FALSE,FALSE
+13,2024/12/11,League phase,Matchday 6,Benfica,Bologna,0,0,0.5,FALSE,FALSE
+13,2024/12/11,League phase,Matchday 6,Arsenal,Monaco,3,0,1,FALSE,FALSE
+13,2024/12/11,League phase,Matchday 6,Milan,Crvena Zvezda,2,1,1,FALSE,FALSE
+13,2024/12/11,League phase,Matchday 6,Feyenoord,Sparta Praha,4,2,1,FALSE,FALSE
+13,2024/12/11,League phase,Matchday 6,Stuttgart,Young Boys,5,1,1,FALSE,FALSE
+19,2025/1/21,League phase,Matchday 7,Atalanta,Sturm Graz,5,0,1,FALSE,FALSE
+19,2025/1/21,League phase,Matchday 7,Monaco,Aston Villa,1,0,1,FALSE,FALSE
+19,2025/1/21,League phase,Matchday 7,Slovan Bratislava,Stuttgart,1,3,0,FALSE,FALSE
+19,2025/1/21,League phase,Matchday 7,Club Brugge,Juventus,0,0,0.5,FALSE,FALSE
+19,2025/1/21,League phase,Matchday 7,Atlético de Madrid,Bayer Leverkusen,2,1,1,FALSE,FALSE
+19,2025/1/21,League phase,Matchday 7,Benfica,Barcelona,4,5,0,FALSE,FALSE
+19,2025/1/21,League phase,Matchday 7,Liverpool,Lille,2,1,1,FALSE,FALSE
+19,2025/1/21,League phase,Matchday 7,Bologna,Borussia Dortmund,2,1,1,FALSE,FALSE
+19,2025/1/21,League phase,Matchday 7,Crvena Zvezda,PSV Eindhoven,2,3,0,FALSE,FALSE
+19,2025/1/22,League phase,Matchday 7,Leipzig,Sporting CP,2,1,1,FALSE,FALSE
+19,2025/1/22,League phase,Matchday 7,Shakhtar Donetsk,Brest,2,0,1,FALSE,FALSE
+19,2025/1/22,League phase,Matchday 7,Real Madrid,Salzburg,5,1,1,FALSE,FALSE
+19,2025/1/22,League phase,Matchday 7,Paris Saint-Germain,Manchester City,4,2,1,FALSE,FALSE
+19,2025/1/22,League phase,Matchday 7,Sparta Praha,Inter,0,1,0,FALSE,FALSE
+19,2025/1/22,League phase,Matchday 7,Arsenal,GNK Dinamo,3,0,1,FALSE,FALSE
+19,2025/1/22,League phase,Matchday 7,Celtic,Young Boys,1,0,1,FALSE,FALSE
+19,2025/1/22,League phase,Matchday 7,Feyenoord,Bayern München,3,0,1,FALSE,FALSE
+19,2025/1/22,League phase,Matchday 7,Milan,Girona,1,0,1,FALSE,FALSE
+20,2025/1/29,League phase,Matchday 8,Sporting CP,Bologna,1,1,0.5,FALSE,FALSE
+20,2025/1/29,League phase,Matchday 8,PSV Eindhoven,Liverpool,3,2,1,FALSE,FALSE
+20,2025/1/29,League phase,Matchday 8,Young Boys,Crvena Zvezda,0,1,0,FALSE,FALSE
+20,2025/1/29,League phase,Matchday 8,Stuttgart,Paris Saint-Germain,1,4,0,FALSE,FALSE
+20,2025/1/29,League phase,Matchday 8,Sturm Graz,Leipzig,1,0,1,FALSE,FALSE
+20,2025/1/29,League phase,Matchday 8,Manchester City,Club Brugge,3,1,1,FALSE,FALSE
+20,2025/1/29,League phase,Matchday 8,Bayern München,Slovan Bratislava,3,1,1,FALSE,FALSE
+20,2025/1/29,League phase,Matchday 8,Inter,Monaco,3,0,1,FALSE,FALSE
+20,2025/1/29,League phase,Matchday 8,Borussia Dortmund,Shakhtar Donetsk,3,1,1,FALSE,FALSE
+20,2025/1/29,League phase,Matchday 8,Barcelona,Atalanta,2,2,0.5,FALSE,FALSE
+20,2025/1/29,League phase,Matchday 8,Bayer Leverkusen,Sparta Praha,2,0,1,FALSE,FALSE
+20,2025/1/29,League phase,Matchday 8,Juventus,Benfica,0,2,0,FALSE,FALSE
+20,2025/1/29,League phase,Matchday 8,GNK Dinamo,Milan,2,1,1,FALSE,FALSE
+20,2025/1/29,League phase,Matchday 8,Salzburg,Atlético de Madrid,1,4,0,FALSE,FALSE
+20,2025/1/29,League phase,Matchday 8,Lille,Feyenoord,6,1,1,FALSE,FALSE
+20,2025/1/29,League phase,Matchday 8,Aston Villa,Celtic,4,2,1,FALSE,FALSE
+20,2025/1/29,League phase,Matchday 8,Girona,Arsenal,1,2,0,FALSE,FALSE
+20,2025/1/29,League phase,Matchday 8,Brest,Real Madrid,0,3,0,FALSE,FALSE
+22,2025/2/11,Knockout phase play-off,First legs,Brest,Paris Saint-Germain,0,3,0,FALSE,FALSE
+22,2025/2/11,Knockout phase play-off,First legs,Manchester City,Real Madrid,2,3,0,FALSE,FALSE
+22,2025/2/11,Knockout phase play-off,First legs,Juventus,PSV Eindhoven,2,1,1,FALSE,FALSE
+22,2025/2/11,Knockout phase play-off,First legs,Sporting CP,Borussia Dortmund,0,3,0,FALSE,FALSE
+22,2025/2/12,Knockout phase play-off,First legs,Club Brugge,Atalanta,2,1,1,FALSE,FALSE
+22,2025/2/12,Knockout phase play-off,First legs,Feyenoord,Milan,1,0,1,FALSE,FALSE
+22,2025/2/12,Knockout phase play-off,First legs,Celtic,Bayern München,1,2,0,FALSE,FALSE
+22,2025/2/12,Knockout phase play-off,First legs,Monaco,Benfica,0,1,0,FALSE,FALSE
+23,2025/2/18,Knockout phase play-off,Second legs,Milan,Feyenoord,1,1,0.5,FALSE,FALSE
+23,2025/2/18,Knockout phase play-off,Second legs,Atalanta,Club Brugge,1,3,0,FALSE,FALSE
+23,2025/2/18,Knockout phase play-off,Second legs,Bayern München,Celtic,1,1,0.5,FALSE,FALSE
+23,2025/2/18,Knockout phase play-off,Second legs,Benfica,Monaco,3,3,0.5,FALSE,FALSE
+23,2025/2/19,Knockout phase play-off,Second legs,Borussia Dortmund,Sporting CP,0,0,0.5,FALSE,FALSE
+23,2025/2/19,Knockout phase play-off,Second legs,Paris Saint-Germain,Brest,7,0,1,FALSE,FALSE
+23,2025/2/19,Knockout phase play-off,Second legs,Real Madrid,Manchester City,3,1,1,FALSE,FALSE
+23,2025/2/19,Knockout phase play-off,Second legs,PSV Eindhoven,Juventus,3,1,1,TRUE,FALSE
+25,2025/3/4,Round of 16,First legs,Club Brugge,Aston Villa,1,3,0,FALSE,FALSE
+25,2025/3/4,Round of 16,First legs,Real Madrid,Atlético de Madrid,2,1,1,FALSE,FALSE
+25,2025/3/4,Round of 16,First legs,PSV Eindhoven,Arsenal,1,7,0,FALSE,FALSE
+25,2025/3/4,Round of 16,First legs,Borussia Dortmund,Lille,1,1,0.5,FALSE,FALSE
+25,2025/3/5,Round of 16,First legs,Feyenoord,Inter,0,2,0,FALSE,FALSE
+25,2025/3/5,Round of 16,First legs,Paris Saint-Germain,Liverpool,0,1,0,FALSE,FALSE
+25,2025/3/5,Round of 16,First legs,Bayern München,Bayer Leverkusen,3,0,1,FALSE,FALSE
+25,2025/3/5,Round of 16,First legs,Benfica,Barcelona,0,1,0,FALSE,FALSE
+26,2025/3/11,Round of 16,Second legs,Barcelona,Benfica,3,1,1,FALSE,FALSE
+26,2025/3/11,Round of 16,Second legs,Liverpool,Paris Saint-Germain,0,1,0,TRUE,TRUE
+26,2025/3/11,Round of 16,Second legs,Inter,Feyenoord,2,1,1,FALSE,FALSE
+26,2025/3/11,Round of 16,Second legs,Bayer Leverkusen,Bayern München,0,2,0,FALSE,FALSE
+26,2025/3/12,Round of 16,Second legs,Lille,Borussia Dortmund,1,2,0,FALSE,FALSE
+26,2025/3/12,Round of 16,Second legs,Aston Villa,Club Brugge,3,0,1,FALSE,FALSE
+26,2025/3/12,Round of 16,Second legs,Atlético de Madrid,Real Madrid,1,0,1,TRUE,TRUE
+26,2025/3/12,Round of 16,Second legs,Arsenal,PSV Eindhoven,2,2,0.5,FALSE,FALSE
+30,2025/4/8,Quarter-final,First legs,Arsenal,Real Madrid,3,0,1,FALSE,FALSE
+30,2025/4/8,Quarter-final,First legs,Bayern München,Inter,1,2,0,FALSE,FALSE
+30,2025/4/9,Quarter-final,First legs,Paris Saint-Germain,Aston Villa,3,1,1,FALSE,FALSE
+30,2025/4/9,Quarter-final,First legs,Barcelona,Borussia Dortmund,4,0,1,FALSE,FALSE
+31,2025/4/15,Quarter-final,Second legs,Borussia Dortmund,Barcelona,3,1,1,FALSE,FALSE
+31,2025/4/15,Quarter-final,Second legs,Aston Villa,Paris Saint-Germain,3,2,1,FALSE,FALSE
+31,2025/4/16,Quarter-final,Second legs,Inter,Bayern München,2,2,0.5,FALSE,FALSE
+31,2025/4/16,Quarter-final,Second legs,Real Madrid,Arsenal,1,2,0,FALSE,FALSE
+33,2025/4/29,Semi-final,First legs,Arsenal,Paris Saint-Germain,0,1,0,FALSE,FALSE
+33,2025/4/30,Semi-final,First legs,Barcelona,Inter,3,3,0.5,FALSE,FALSE
+34,2025/5/6,Semi-final,Second legs,Inter,Barcelona,4,3,1,TRUE,FALSE
+34,2025/5/7,Semi-final,Second legs,Paris Saint-Germain,Arsenal,2,1,1,FALSE,FALSE
+37,2025/5/31,Final,,Paris Saint-Germain,Inter,5,0,1,FALSE,FALSE
